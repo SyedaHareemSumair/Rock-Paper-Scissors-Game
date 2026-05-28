@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;/*  */
+}
+
+h2{
+    background-color: #251930;
+    color: #f5eaff;
+    height: 70px;
+    line-height: 70px;
+    text-align: center;
+}
+
+#choices{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+
+.emoji{
+    font-size: 100px;
+    margin-top: 5rem;
+        padding: 20px;
+        background-color: #f5eaff;
+        border-radius: 50%;
+
+}
+
+.emoji:hover{
+    border: 4px #251930 solid;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.score-board{
+    display: flex;
+    margin-top: 3rem;
+    justify-content: center;
+    font-size: 25px;
+    gap: 100px;
+}
+
+.msg-container{
+    display: flex;
+    justify-content: center;
+}
+
+.show-choice{
+    margin-top: 20px;
+    font-size: 20px;
+    text-align: center;
+}
+
+#user-choice{
+    color: #251930;
+}
+
+#comp-choice{
+    color: #251930;
+}
+
+
+#msg{
+    margin-top: 3rem;
+    background-color: #251930;
+    color: #f5eaff;
+    height: 30px;
+    font-size: 18px;
+    line-height: 30px;
+    text-align: center;
+    width: 170px;
+    padding: 10px;
+    border-radius: 20px;
+
+}
+
+@media (max-width: 768px){
+
+    h2{
+        font-size: 24px;
+    }
+
+    #choices{
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .emoji{
+        font-size: 70px;
+        padding: 15px;
+        margin-top: 3rem;
+    }
+
+    .score-board{
+        gap: 50px;
+        font-size: 20px;
+    }
+
+    .show-choice{
+        font-size: 18px;
+        padding: 0 10px;
+    }
+
+    #msg{
+        width: 140px;
+        font-size: 16px;
+        padding: 8px;
+    }
+}
+
+
+@media (max-width: 480px){
+
+    h2{
+        font-size: 20px;
+        height: 60px;
+        line-height: 60px;
+    }
+
+    #choices{
+        gap: 15px;
+    }
+
+    .emoji{
+        font-size: 55px;
+        padding: 12px;
+    }
+
+    .score-board{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        font-size: 18px;
+    }
+
+    #msg{
+        width: 130px;
+        font-size: 14px;
+    }
+}
